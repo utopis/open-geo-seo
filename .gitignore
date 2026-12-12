@@ -13,7 +13,8 @@ web/dist/
 
 # Local Data & Secrets
 data/*.duckdb*
-data/*.db
+*.db
+*.sqlite*
 .env
 
 # Logs & OS

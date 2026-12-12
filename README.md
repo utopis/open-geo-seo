@@ -19,6 +19,8 @@ Stop paying **$99–$499/mo** (or **$1,500/mo** with Semrush/Ahrefs add-ons) jus
 
 ## Option 1 · 1-Prompt Setup (Claude Code / Antigravity / Cursor) — Fastest
 
+This repo includes built-in **[`SKILL.md`](./SKILL.md)** and **[`CLAUDE.md`](./CLAUDE.md)** files so AI coding agents can boot the server, configure your brand & API keys, import prompts, and run GEO/SEO audits directly against the local REST API.
+
 Paste this single sentence into Claude Code, Antigravity, or Cursor:
 
 > *"Clone `https://github.com/utopis/open-geo-seo`, run `./start.sh`, verify `http://localhost:8104/api/health` returns `ok`, and give me the local URL so I can open the Open GEO/SEO dashboard."*
@@ -67,6 +69,7 @@ By default, **Open GEO/SEO** starts in **DEMO DATA** mode with seeded DTC brand 
 | `SERPBEAR_URL` & `SERPBEAR_API_KEY` | Self-Hosted SerpBear | Optional external rank sync | [github.com/towfiqi/serpbear](https://github.com/towfiqi/serpbear) |
 | `JINA_API_KEY` | Jina Reader (`r.jina.ai`) | Higher rate limits on URL extraction (optional) | [jina.ai/reader](https://jina.ai/reader/) |
 | `CRAWL4AI_URL` & `CRAWL4AI_API_TOKEN` | Self-Hosted Crawl4AI | Optional JS-rendered page crawling | [github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) |
+| `DATABASE_URL` | Optional Postgres URL | Future Postgres swap (default: DuckDB at `./data/app.duckdb`) | Your Postgres provider |
 
 Optional CLI jobs for cron / GitHub Actions / scheduled runs:
 
@@ -97,6 +100,20 @@ Tracking your AI visibility and rankings should be free. Turning those citation 
 👉 **[Join the AI Commerce Community →](https://ai-commerce-community.up.railway.app)**
 
 ---
+
+---
+
+## Unlock All 13+ Free E-Commerce Repos & Private AI Agent Skills
+
+This tool is just **1 of 13+ open-source e-commerce SaaS replacements** built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** — covering Creative Analytics, 1st-Party Attribution, Store & Meta Ad Spy, GEO/SEO AI Search, AI Ad Ripper, Creator CRM, Landing Page Builder, MMM Budget Planner, Server-Side Tracking, AI Helpdesk, LTV Cohorts, AI Shopping Agent, and SMS Commerce.
+
+Inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** you get:
+- **Every free & member-only e-commerce repo** in one place (with `SKILL.md` agent setups for Claude Code, Antigravity & Cursor)
+- **Private agentic ad-creation, AI B-roll, and one-shot creative workflows**
+- **50%+ off frontier AI models** and 40+ 8- and 9-figure operators sharing what is working right now
+
+👉 **[Join the AI Commerce Community for all our other repos →](https://ai-commerce-community.up.railway.app)**
+
 
 ## License & Attribution
 
