@@ -67,7 +67,6 @@ By default, **Open GEO/SEO** starts in **DEMO DATA** mode with seeded DTC brand 
 | `SERPBEAR_URL` & `SERPBEAR_API_KEY` | Self-Hosted SerpBear | Optional external rank sync | [github.com/towfiqi/serpbear](https://github.com/towfiqi/serpbear) |
 | `JINA_API_KEY` | Jina Reader (`r.jina.ai`) | Higher rate limits on URL extraction (optional) | [jina.ai/reader](https://jina.ai/reader/) |
 | `CRAWL4AI_URL` & `CRAWL4AI_API_TOKEN` | Self-Hosted Crawl4AI | Optional JS-rendered page crawling | [github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) |
-| `DATABASE_URL` | Optional Postgres URL | Future Postgres swap (default: DuckDB at `./data/app.duckdb`) | Your Postgres provider |
 
 Optional CLI jobs for cron / GitHub Actions / scheduled runs:
 

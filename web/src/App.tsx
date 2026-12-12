@@ -40,7 +40,7 @@ export const App: React.FC = () => {
   const [promptsInitialGap, setPromptsInitialGap] = useState<string>('all');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
-    const saved = localStorage.getItem('open-geo-seo-theme') || localStorage.getItem('free-geo-seo-theme');
+    const saved = localStorage.getItem('open-geo-seo-theme');
     return saved === 'light' ? 'light' : 'dark';
   });
 
