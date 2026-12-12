@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+web/node_modules/
+node_modules/
+web/dist/
+
+# Local Data & Secrets
+data/*.duckdb*
+data/*.db
+.env
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

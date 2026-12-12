@@ -1,0 +1,21 @@
+services:
+  open-geo-seo:
+    build: .
+    container_name: open-geo-seo
+    ports:
+      - "${PORT:-8104}:8104"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - PORT=8104
+      - DUCKDB_PATH=/app/data/app.duckdb
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "/app/.venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8104/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    restart: unless-stopped
