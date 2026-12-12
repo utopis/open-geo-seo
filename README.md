@@ -1,6 +1,6 @@
-# Open GEO/SEO — Free Self-Hosted Profound / Peec AI & Rank Tracker Alternative
+# Open GEO/SEO — Free Self-Hosted AI Citation & Rank Tracker
 
-Stop paying **$99–$499/mo** (or **$1,500/mo** with Semrush/Ahrefs add-ons) just to track how AI search engines cite your brand and monitor daily Google rankings.
+Stop paying **$99–$499/mo** (or **$1,500/mo** with SEO-suite add-ons) just to track how AI search engines cite your brand and monitor daily Google rankings.
 
 **Open GEO/SEO** is a free, open-source, obsidian dark-mode AI search visibility (GEO) tracker, SERP keyword rank tracker, and competitor content gap analyzer built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)**. Run it locally on your own Mac/PC or server for **$0/mo** — no SaaS lock-in, full DuckDB data ownership, and instant demo data mode until you bring your own API keys.
 
